@@ -114,7 +114,3 @@ Design and develop a compact, durable, wireless-controlled, four-wheel-drive bat
 - Improve component accessibility and repairability.
 - Test wireless reliability and failsafe operation.
 - Verify spinner containment and safety before competition.
-<img width="304" height="410" alt="Screenshot 2026-10-24 092815" src="https://github.com/user-attachments/assets/99b5d61d-7c1a-4d0c-babd-153f30363327" />
-<img width="254" height="454" alt="Screenshot 2026-10-24 092852" src="https://github.com/user-attachments/assets/a155f302-c7a0-4379-8124-75538c200613" />
-
-<img width="304" height="410" alt="Screenshot 2026-10-24 092815" src="https://github.com/user-attachments/assets/0f2eec1f-e941-4c79-a055-6c861c276571" />
