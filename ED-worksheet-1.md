@@ -25,47 +25,67 @@
 | 18 | Can it be repaired and maintained easily? | Yes, using a modular and accessible design. | | Yes | |
 | 19 | Is it cost-effective to build within budget? | The target project budget is ₹20,000. | | | Yes |
 
-## Problem Definition
+# Battle Robot – Problem Definition
 
-Design and develop a compact, wireless-controlled, four-wheel-drive battle robot capable of moving in all directions, performing sharp turns, pushing opponents and operating a vertical spinner, subject to competition approval. The robot must withstand collisions, protect its motors, battery and electronics, and be easy to operate, maintain and repair while complying with the specified size and weight limits.
+## 1. Objectives
 
-## Objectives
+| Sl. No. | Objective |
+|:---:|---|
+| 1 | To develop a durable and reliable battle robot. |
+| 2 | To achieve high mobility and manoeuvrability. |
+| 3 | To push and manoeuvre against opponents effectively. |
+| 4 | To withstand collisions and impacts. |
+| 5 | To enable reliable wireless control. |
+| 6 | To protect the battery, motors and electronics. |
+| 7 | To make the robot easy to maintain. |
+| 8 | To provide a cost-effective design. |
+| 9 | To make the robot user-friendly. |
 
-1. To develop a durable and reliable battle robot.
-2. To achieve high mobility and manoeuvrability.
-3. To push and manoeuvre against opponents effectively.
-4. To withstand collisions and impacts.
-5. To enable reliable wireless control.
-6. To protect the battery, motors and electronics.
-7. To make the robot easy to maintain.
-8. To provide a cost-effective design.
-9. To make the robot user-friendly.
+## 2. Problem Definition 1.1 – Based on Objectives
 
-## Functions
+Develop a durable, reliable, safe and user-friendly battle robot that provides high mobility and manoeuvrability, pushes opponents effectively, withstands collisions and impacts, enables reliable wireless control, protects its internal components, is easy to maintain, and remains cost-effective.
 
-1. It will move forward and backward.
-2. It will turn left and right.
-3. It will perform sharp turns.
-4. It will push and manoeuvre against opponents.
-5. It will receive wireless remote-control commands.
-6. It will control motor speed and direction.
-7. It will supply power to the motors and controller.
-8. It will protect internal components from impacts.
-9. It will allow easy assembly and maintenance.
+## 3. Functions
 
-## Constraints
+| Sl. No. | Function |
+|:---:|---|
+| 1 | Move forward and backward. |
+| 2 | Turn left and right. |
+| 3 | Perform sharp turns. |
+| 4 | Push and manoeuvre against opponents. |
+| 5 | Receive wireless remote-control commands. |
+| 6 | Control motor speed and direction. |
+| 7 | Supply power to the motors and controller. |
+| 8 | Protect internal components from impacts. |
+| 9 | Allow easy assembly and maintenance. |
+| 10 | Operate a vertical spinner, subject to competition approval. |
 
-1. Maximum dimensions: 1.5 ft × 1.5 ft × 1.5 ft.
-2. Maximum total weight: 3 kg.
-3. The robot must withstand expected match impacts.
-4. It must comply with all competition rules.
-5. It must operate safely.
-6. The battery and electronics must be securely mounted.
-7. The target project budget is ₹20,000.
-8. It must operate for the required match duration.
-9. It must be easy to repair and maintain.
-10. Acrylic, plastic and other permitted non-metal materials must be used for the structure.
-11. Metal may be used for the spinner only, subject to the exact competition rules.
+## 4. Problem Definition 1.2 – Based on Functions and Objectives
+
+Design and develop a wireless-controlled, four-wheel-drive battle robot that can move in all directions, perform sharp turns, push and manoeuvre against opponents, and operate a vertical spinner, subject to competition approval. The robot should be durable, reliable, safe and user-friendly, with high mobility and manoeuvrability. It should withstand collisions, provide reliable wireless control, protect its motors, battery and electronics, be easy to maintain, and offer a cost-effective design.
+
+## 5. Constraints
+
+| Sl. No. | Constraint |
+|:---:|---|
+| 1 | Maximum dimensions: 1.5 ft × 1.5 ft × 1.5 ft. |
+| 2 | Maximum total weight: 3 kg. |
+| 3 | The robot must withstand expected match impacts. |
+| 4 | It must comply with all competition rules. |
+| 5 | It must operate safely. |
+| 6 | The battery and electronics must be securely mounted. |
+| 7 | Target project budget: ₹20,000. |
+| 8 | It must operate for the required match duration. |
+| 9 | It must be easy to repair and maintain. |
+| 10 | The structure must use acrylic, plastic and other permitted non-metal materials. |
+| 11 | Metal may be used for the spinner only, subject to the exact competition rules. |
+
+## 6. Problem Definition 1.3 – Based on Functions, Objectives and Constraints
+
+Design and develop a compact, wireless-controlled, four-wheel-drive battle robot that can move in all directions, perform sharp turns, push and manoeuvre against opponents, and operate a vertical spinner, subject to competition approval. The robot should be durable, reliable, safe and user-friendly, with high mobility, effective collision resistance, reliable wireless control, protected internal components, and easy maintenance and repair.
+
+The robot must remain within the maximum dimensions of 1.5 ft × 1.5 ft × 1.5 ft, a maximum total weight of 3 kg, and a target budget of ₹20,000. Its structure must use acrylic, plastic and other permitted non-metal materials, with metal restricted to the spinner, subject to the exact competition rules. The battery, motors and electronics must be securely mounted. The robot must comply with all competition safety requirements and operate reliably for the required match duration.
+
 
 ## Need Statement
 
