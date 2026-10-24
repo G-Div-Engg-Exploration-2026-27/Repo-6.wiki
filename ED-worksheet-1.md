@@ -3,27 +3,32 @@
 
 ## Activity 1: Functions Table
 
+
+## Activity: Questions and Classification Table
+
 | No. | Questions | Answers | Objective | Function | Constraint |
-|---:|---|---|:---:|:---:|:---:|
-| 1 | Can it move forward, backward, left and right? | Yes, using four-wheel drive. | Yes | Yes | |
-| 2 | Can it perform sharp turns? | Yes, using differential motor control. | | Yes | |
-| 3 | Can it push and manoeuvre against an opponent? | Yes, using suitable geared motors and high-grip wheels. | Yes | Yes | |
-| 4 | Can it withstand collisions during a match? | Yes, using a rigid plastic chassis and protective panels. | Yes | | Yes |
-| 5 | Can it be controlled wirelessly? | Yes, using a wireless RC transmitter and receiver. | | Yes | |
-| 6 | Will the wireless control have sufficient range? | The control system will be tested for reliable operation throughout the arena. | | | Yes |
-| 7 | Will the motor control allow precise movement? | Yes, using suitable motor drivers and differential steering. | | Yes | |
-| 8 | Can it operate with high-torque motors? | Yes, using suitable geared drive motors. | | Yes | |
-| 9 | Will it have a strong and rigid chassis? | Yes, using a properly designed acrylic or permitted plastic structure. | Yes | | Yes |
-| 10 | Can it be protected from opponent weapons? | Yes, using a low-profile design and protective plastic panels. | Yes | | Yes |
-| 11 | Can it be assembled and disassembled easily? | Yes, using modular construction and suitable fasteners. | | Yes | |
-| 12 | Can the electronics be safely housed and protected? | Yes, by securing them inside a protective enclosure. | | Yes | |
-| 13 | Will it have a reliable power supply? | Yes, using a suitable rechargeable battery. | | Yes | |
-| 14 | Can it run for the required match duration? | Battery capacity will be selected and tested for the required duration. | | Yes | |
-| 15 | Does it meet the size limit of 1.5 ft × 1.5 ft × 1.5 ft? | The complete robot will remain within the specified dimensions. | | | Yes |
-| 16 | Will the total weight be within the allowed limit? | The complete robot will remain within the 3 kg limit. | | | Yes |
-| 17 | Will it operate safely for users and others? | Yes, with a power disconnect, weapon lock and tested failsafe. | Yes | | |
-| 18 | Can it be repaired and maintained easily? | Yes, using a modular and accessible design. | | Yes | |
-| 19 | Is it cost-effective to build within budget? | The target project budget is ₹20,000. | | | Yes |
+|:---:|---|---|:---:|:---:|:---:|
+| 1 | Can it move forward, backward, left and right? | Yes, using four-wheel drive and differential motor control. | | YES | |
+| 2 | Can it perform sharp turns? | Yes, using independent control of the drive motors. | | YES | |
+| 3 | Can it push and manoeuvre against an opponent? | Yes, using suitable drive motors, wheels and a front wedge. | | YES | |
+| 4 | Can it withstand collisions during the match? | Yes, using a reinforced chassis and impact protection. | YES | | |
+| 5 | Can it be controlled wirelessly? | Yes, using a wireless transmitter and receiver. | | YES | |
+| 6 | Will the wireless control have sufficient range? | Yes, using a control system that meets the required operating range. | | | YES |
+| 7 | Will the motor control allow precise movements? | Yes, using a suitable motor driver and independent motor control. | | YES | |
+| 8 | Can it operate with high-torque motors? | Yes, using suitably rated DC gear motors and compatible motor drivers. | | YES | |
+| 9 | Will it have a strong, rigid chassis? | Yes, using a properly designed chassis made from permitted materials. | YES | | |
+| 10 | Can it be protected from opponent weapons, such as flippers? | Partially, using a low-profile wedge and suitable impact protection. | YES | | |
+| 11 | Can it be assembled and disassembled easily? | Yes, using modular construction and accessible fasteners. | YES | | |
+| 12 | Can the electronics be safely housed and protected? | Yes, by securing the electronics inside a protective enclosure. | | YES | |
+| 13 | Will it have a reliable power supply and battery? | Yes, using a suitable rechargeable battery and compatible electrical components. | | YES | |
+| 14 | Can it run for the required match duration? | Yes, with a battery capacity suitable for the expected power consumption. | | | YES |
+| 15 | Does it meet the size limit of 1.5 ft × 1.5 ft × 1.5 ft? | The complete robot must remain within the specified dimensions. | | | YES |
+| 16 | Will the total weight be within the allowed limit? | The complete robot must weigh no more than 3 kg. | | | YES |
+| 17 | Will it operate safely for users and others? | Yes, using secure components, safe operating procedures and appropriate testing. | YES | | |
+| 18 | Can it be repaired and maintained easily? | Yes, using accessible components and modular construction. | YES | | |
+| 19 | Is it cost-effective to build within the budget? | Yes, the design must remain within the target budget of ₹20,000. | | | YES |
+| 20 | Can it operate a vertical spinner? | Yes, using a suitable spinner drive system, subject to competition approval. | | YES | |
+
 
 # Battle Robot – Problem Definition
 
