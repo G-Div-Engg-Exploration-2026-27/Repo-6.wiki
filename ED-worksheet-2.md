@@ -82,6 +82,9 @@ flowchart TD
 
 
 ## Activity 3: Morphological Chart
+<img width="604" height="406" alt="Screenshot 2026-10-24 114038" src="https://github.com/user-attachments/assets/376c2789-510b-4f73-8460-34389124769b" />
+
+
 
 | No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---:|---|---|---|---|---|
