@@ -1,6 +1,4 @@
 
-<img width="363" height="142" alt="Screenshot 2026-10-24 101043" src="https://github.com/user-attachments/assets/af030ccf-7d0e-49be-ad9c-2d7cc65dae08" />
-![alt](url)
 # Team 6: Battle Robot Design
 
 A four-wheel-drive, wireless-controlled battle robot featuring a plastic front wedge and a metal vertical spinner, subject to competition approval.
@@ -44,29 +42,44 @@ A four-wheel-drive, wireless-controlled battle robot featuring a plastic front w
 | 18 | Remains within budget. | Target a total project cost of ₹20,000. |
 | 19 | Complies with competition rules. | Verify material, weapon, safety, size and weight requirements. |
 
-## Activity 2: Function Tree
+
+# Activity 2: Function Tree
 
 ```mermaid
 flowchart TD
-    A["Battle Robot"]
-    A --> B["Locomotion"]
-    A --> C["Attack System"]
-    A --> D["Defence"]
-    A --> E["Control and Power"]
+    A["BATTLE ROBOT<br/>Defeat and manoeuvre against opponents"]
 
-    B --> B1["Move Forward and Backward"]
-    B --> B2["Turn Left and Right"]
+    A --> B["LOCOMOTION AND DRIVE SYSTEM"]
+    A --> C["ATTACK AND DEFENCE SYSTEM"]
+    A --> D["CONTROL AND POWER SYSTEM"]
 
-    C --> C1["Operate Vertical Spinner"]
-    C --> C2["Push and Manoeuvre Opponents"]
+    B --> B1["Move forward and backward"]
+    B --> B2["Turn left and right"]
+    B --> B3["Perform sharp turns"]
+    B --> B4["Push and manoeuvre against opponents"]
+    B --> B5["Maintain wheel traction"]
 
-    D --> D1["Plastic Front Wedge"]
-    D --> D2["Protect Internal Components"]
+    C --> C1["Rotate the metal vertical spinner"]
+    C --> C2["Engage opponents using the weapon and front wedge"]
+    C --> C3["Push opponents using the sloped plastic wedge"]
+    C --> C4["Deflect opponent attacks"]
+    C --> C5["Protect the chassis and internal components"]
 
-    E --> E1["Wireless Remote Control"]
-    E --> E2["Battery and Power Distribution"]
-    E --> E3["Failsafe and Power Disconnect"]
+    D --> D1["Receive wireless remote-control commands"]
+    D --> D2["Control drive motor speed and direction"]
+    D --> D3["Activate and control the weapon"]
+    D --> D4["Supply electrical power to motors and controllers"]
+    D --> D5["Provide safe power isolation and failsafe operation"]
+
+    style A fill:#d6eaff,stroke:#222,stroke-width:3px,color:#111
+    style B fill:#c9edc8,stroke:#222,stroke-width:2px,color:#111
+    style C fill:#c9edc8,stroke:#222,stroke-width:2px,color:#111
+    style D fill:#c9edc8,stroke:#222,stroke-width:2px,color:#111
+
+    classDef function fill:#d6eaff,stroke:#222,color:#111
+    class B1,B2,B3,B4,B5,C1,C2,C3,C4,C5,D1,D2,D3,D4,D5 function
 ```
+
 
 ## Activity 3: Morphological Chart
 
