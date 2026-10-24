@@ -1,3 +1,5 @@
+
+<img width="363" height="142" alt="Screenshot 2026-10-24 101043" src="https://github.com/user-attachments/assets/af030ccf-7d0e-49be-ad9c-2d7cc65dae08" />
 ![alt](url)
 # Team 6: Battle Robot Design
 
